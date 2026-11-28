@@ -1,0 +1,29 @@
+{
+  "name": "AvatarPerformanceAnalyzer",
+  "id": "com.mi-0698.avatarperformanceanalyzer",
+  "url": "https://mi-0698.github.io/avatarperformanceanalyzer/index.json",
+  "author": "mi00",
+  "packages": {
+    "com.mi-0698.avatarperformanceanalyzer": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.mi-0698.avatarperformanceanalyzer",
+          "version": "1.0.0",
+          "displayName": "AvatarPerformanceAnalyzer",
+          "description": "",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/avatarperformanceanalyzer/releases/download/v1.0.0/com.mi-0698.avatarperformanceanalyzer-1.0.0.zip",
+          "zipSHA256": "2d81c3e94d29242f721007aa82762a4e09470ba9c5ccea18b3e2b003da66662f"
+        }
+      }
+    }
+  }
+}

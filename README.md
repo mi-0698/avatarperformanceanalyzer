@@ -1,6 +1,6 @@
 # AvatarPerformanceAnalyzer
 
-Unity / VRChat tool package.
+VRCアバターのVRC上でのパフォーマンスを計算します
 
 ## Package Info
 - **Package Name**: `com.mi-0698.avatarperformanceanalyzer`

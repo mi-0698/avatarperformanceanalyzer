@@ -1,8 +1,8 @@
 {
   "name": "com.mi-0698.avatarperformanceanalyzer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "AvatarPerformanceAnalyzer",
-  "description": "",
+  "description": "VRCアバターのVRC上でのパフォーマンスを計算します",
   "unity": "2022.3",
   "license": "MIT",
   "author": {
